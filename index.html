@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Neomorphic Dial</title>
+    <title>Flashlight button</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
@@ -12,13 +12,43 @@
     <script src="https://unpkg.com/@rive-app/webgl2@latest"></script>
     </head>
 <body>
+    <!-- Full-screen SVG pattern background -->
+    <div class="material-pattern">
+        <!-- PASTE YOUR SVG CODE HERE -->
+        <svg width="100%" height="100%" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+                <g filter="url(#filter0_n_2332_227)">
+                  <rect width="100%" height="100%" fill="url(#paint0_linear_2332_227)"/>
+                </g>
+                <defs>
+                  <filter id="filter0_n_2332_227" x="0" y="0" width="100%" height="100%" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                    <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+                    <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+                    <feTurbulence type="fractalNoise" baseFrequency="0.71428573131561279 0.71428573131561279" stitchTiles="stitch" numOctaves="3" result="noise" seed="9564"/>
+                    <feColorMatrix in="noise" type="luminanceToAlpha" result="alphaNoise"/>
+                    <feComponentTransfer in="alphaNoise" result="coloredNoise1">
+                      <feFuncA type="discrete" tableValues="0 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 "/>
+                    </feComponentTransfer>
+                    <feComposite operator="in" in2="shape" in="coloredNoise1" result="noise1Clipped"/>
+                    <feFlood flood-color="rgba(0, 0, 0, 0.25)" result="color1Flood"/>
+                    <feComposite operator="in" in2="noise1Clipped" in="color1Flood" result="color1"/>
+                    <feMerge result="effect1_noise_2332_227">
+                      <feMergeNode in="shape"/>
+                      <feMergeNode in="color1"/>
+                    </feMerge>
+                  </filter>
+                  <linearGradient id="paint0_linear_2332_227" x1="206" y1="0" x2="206" y2="917" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#3D3D3D"/>
+                    <stop offset="1" stop-color="#2C2C2C"/>
+                  </linearGradient>
+                </defs>
+        </svg>
+    </div>
+
     <div class="content">
-        <p class="font-sm" style="margin-bottom: var(--spacing-md); text-align: center;">ADJUST YOUR PHONE'S VOLUME BY TURNING THE DIAL</p>
     <div class="container">
-        <div class="dial-wrapper">
+        <div class="button-wrapper">
             <canvas id="riveCanvas" width="800" height="800"></canvas>
         </div>
-        <span id="label" class="font-lg">100</span>
     </div>
 
     </div>

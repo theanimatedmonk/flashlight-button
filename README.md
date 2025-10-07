@@ -1,5 +1,6 @@
 # Neomorphic Dial
 
+
 A modern, interactive volume control dial with neomorphic design and real-time audio feedback.
 
 ![Neomorphic Dial Interface](https://img.shields.io/badge/Style-Neomorphic-blueviolet) ![Built with Rive](https://img.shields.io/badge/Built%20with-Rive-ff6b6b)
