@@ -1,51 +1,31 @@
-# Neomorphic Dial
+# Skeuomorphic Flashlight Button
 
+An interactive flashlight button with realistic skeuomorphic design and smooth animations.
 
-A modern, interactive volume control dial with neomorphic design and real-time audio feedback.
-
-![Neomorphic Dial Interface](https://img.shields.io/badge/Style-Neomorphic-blueviolet) ![Built with Rive](https://img.shields.io/badge/Built%20with-Rive-ff6b6b)
+![Built with Rive](https://img.shields.io/badge/Built%20with-Rive-ff6b6b) ![Interactive](https://img.shields.io/badge/Interactive-Button-brightgreen)
 
 ## ✨ Features
 
-- **Interactive Dial Control**: Smooth pointer movement with real-time feedback
-- **Audio System**: Incremental sound feedback on every 2-unit change (25-175 range)  
-- **Color-Coded Zones**: Green (25-100%), Yellow (100-125%), Red (125-175%)
-- **Neomorphic Design**: Modern soft UI with subtle shadows and highlights
-- **Responsive**: Works seamlessly on desktop and mobile devices
+- **Skeuomorphic Design** - Realistic button styling with depth and shadows
+- **Interactive Animation** - Smooth ON/OFF toggle states
+- **Material Background** - Procedural noise texture pattern
+- **Responsive Design** - Works on desktop and mobile
 
-## 🛠️ Technical Implementation
+## 🚀 How to Use
 
-- **Rive Data Binding**: Uses Rive's pointer move listener to expose real-time X,Y coordinates
-- **Angle Calculation**: Custom JavaScript function converts coordinates to precise dial angles
-- **Value Mapping**: Mathematical interpolation between angle positions and perceived dial values
-- **Audio Integration**: Web Audio API with browser autoplay policy compliance
+1. Open `index.html` in your browser
+2. Click the flashlight button to toggle ON/OFF
+3. Enjoy the smooth animations and realistic design
 
-## 🚀 How It Works
-
-1. Rive animation captures pointer coordinates via data binding
-2. JavaScript calculates the angle from center point using `Math.atan2()`
-3. Angle is mapped to dial value range (25-175%) with smooth interpolation  
-4. Audio feedback triggers on increment changes with smart rounding
-5. Visual feedback updates color zones and percentage display
-
-## 📁 Project Structure
+## 📁 Files
 
 ```
-├── index.html              # Main HTML with Inter font integration
-├── script.js               # Core logic + audio system
-├── style.css               # Neomorphic styling with CSS variables  
-├── neomorphic_dial.riv     # Rive animation file
-└── sounds/
-    └── dial-sound.mp3      # Audio feedback file
+├── index.html              # Main interface
+├── script.js               # Button logic
+├── style.css               # Skeuomorphic styling
+└── flashlight_button.riv   # Rive animation
 ```
-
-## 🎯 Usage
-
-1. Open `index.html` in a modern browser
-2. Click anywhere to enable audio (browser policy requirement)
-3. Drag or click on the dial to adjust volume
-4. Enjoy smooth animations and audio feedback!
 
 ---
 
-**Built with**: Rive, JavaScript, CSS Variables, Web Audio API
+**Built with**: HTML, CSS, JavaScript, Rive
